@@ -1,5 +1,6 @@
 {
-  "name": ARSHAVIN HENZ
+  "name"arshavin-henz-md",
+"version": "1.0.0",
   "version": "1.0.0",
   "description": "Bot WhatsApp Using Lib Baileys Multi Device",
   "main": "start.js",
