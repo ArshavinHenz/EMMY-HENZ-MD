@@ -1,8 +1,7 @@
-
-  "main":{
-  "name": "arshavin-henz-md",
+"name": "arshavin-henz-md",
   "version": "1.0.0",
-  "description": "Bot WhatsApp Using Lib Baileys Multi Device", "start.js",
+  "description": "Bot WhatsApp Using Lib Baileys Multi Device",
+  "main": "start.js",
   "type": "commonjs",
   "scripts": {
     "start": "node start.js"              
