@@ -5,41 +5,41 @@ const chalk = require('chalk');
 
 
 //~~~~~~~~< Owner Information>~~~~~~~~~~~~~~\\
-global.ytname = process.env.YT_NAME || "YT: 𝐄𝐌𝐌𝐘 𝐇𝐄𝐍𝐙 𝐓𝐄𝐂𝐇";
+global.ytname = process.env.YT_NAME || Arshavin Md
 
-global.socialm = process.env.GITHUB_USERNAME || "GitHub: EMMYHENZ-TECH";
+global.socialm = process.env.GITHUB_USERNAME || Arshavin 😎😎
 
-global.location = process.env.LOCATION || "Africa, Nigeria, Calabar";
+global.location = process.env.LOCATION || "Africa, kenya mombasa 
 
 
 //~~~~~~~~<Session and Bot Details>~~~~~~~~~~~~~\\
 global.SESSION_ID = process.env.SESSION_ID || '';
 
-global.botname = process.env.BOT_NAME || '𝗘𝗠𝗠𝗬_𝗛𝗘𝗡𝗭-𝗠𝗗';
+global.botname = process.env.BOT_NAME || Arshavin Tech_$#
 
-global.ownernumber = [process.env.OWNER_NUMBER || '2349125042727'];
+global.ownernumber = [process.env.OWNER_NUMBER || 254792939688
 
-global.ownername = process.env.OWNER_NAME || '𝓚𝓘𝓝𝓖 EMMY HENZ';
+global.ownername = process.env.OWNER_NAME || Arshavin 
 
 
 //~~~~~~<Website and Social Links>~~~~~~~~~~\\
-global.websitex = process.env.WEBSITE_URL || "https://youtube.com/@EMMYHENZTECHINFO";
+global.websitex = process.env.WEBSITE_URL || "https://youtube.com/@ArshavinHENZTECHINFO";
 
 global.wagc = process.env.WHATSAPP_CHANNEL || "https://whatsapp.com/channel/0029VangYOt96H4JhFarL10C";
 
 
 //~~~~~~~~<Theme and Miscellaneous>~~~~~~~~~~\\
-global.themeemoji = process.env.THEME_EMOJI || '⭐';
+global.themeemoji = process.env.THEME_EMOJI || '😎;
 
-global.wm = process.env.WATERMARK || "EMMY HENZ TECH.";
+global.wm = process.env.WATERMARK || "ARSHAVIN HENZ TECH.";
 
-global.botscript = process.env.SCRIPT_LINK || 'https://github.com/EMMYHENZ-TECH/';
+global.botscript = process.env.SCRIPT_LINK || 'https://github.com/ARSHAVIN HENZ-TECH/';
 
-global.packname = process.env.PACK_NAME || "EMMY HENZ";
+global.packname = process.env.PACK_NAME || "ARSHAVIN HENZ";
 
-global.author = process.env.AUTHOR_NAME || "𝓝𝓞𝓑𝓛𝓔 EMMY HENZ";
+global.author = process.env.AUTHOR_NAME || "𝓝𝓞𝓑𝓛𝓔 ARSHAVIN HENZ";
 
-global.creator = process.env.CREATOR_NUMBER || "2349125042727@s.whatsapp.net";
+global.creator = process.env.CREATOR_NUMBER || "254792939688@s.whatsapp.net";
 
 
 //~~~~~~~~~~~~~<Bot Settings>~~~~~~~~~~~~~~~\\
